@@ -13,7 +13,7 @@
 
 #### (b) Bit and Byte
 * **Bit means:** One storage location.
-* **Byte means:** 8 Bits work together as a group it call Byte. It can hold max 256.
+* **Byte means:** 8 Bits work together as a group.It call Byte. It can hold max 256.
 * **Number of Bits in 1 Byte:** 8 Bits
 
 ---
